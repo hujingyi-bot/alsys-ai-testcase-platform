@@ -11,7 +11,6 @@ public class CaseDetailVO {
   private String caseName;
   private String caseCode;
   private Integer caseLevel;
-  private Integer priority;
   private Integer caseStatus;
   private String folderPath;
   private String mindMapJson;

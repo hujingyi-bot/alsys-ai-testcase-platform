@@ -26,18 +26,8 @@ public class TestCase {
   private Integer caseType;
   /** 用例等级。 */
   private Integer caseLevel;
-  /** 优先级。 */
-  private Integer priority;
-  /** 前置条件。 */
-  private String precondition;
-  /** 执行步骤。 */
-  private String operationSteps;
-  /** 预期结果。 */
-  private String expectedResult;
   /** 用例状态。 */
   private Integer caseStatus;
-  /** 版本。 */
-  private String version;
   /** 目录路径。 */
   private String folderPath;
   /** 所属目录 ID。 */

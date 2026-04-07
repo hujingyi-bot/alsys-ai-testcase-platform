@@ -368,7 +368,6 @@ public class AiCaseServiceImpl implements AiCaseService {
         row.put("caseName", c.getCaseName());
         row.put("caseCode", c.getCaseCode());
         row.put("caseLevel", c.getCaseLevel());
-        row.put("priority", c.getPriority());
         row.put("caseStatus", c.getCaseStatus());
         row.put("mindMapJson", c.getMindMapJson());
         caseRows.add(row);

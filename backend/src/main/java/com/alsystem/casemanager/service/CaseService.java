@@ -17,7 +17,6 @@ public interface CaseService {
       Long projectId,
       String caseName,
       Integer caseLevel,
-      Integer priority,
       Integer caseStatus,
       String folderPath);
 

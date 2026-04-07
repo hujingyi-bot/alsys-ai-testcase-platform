@@ -75,7 +75,7 @@ const router = createRouter({
 
 router.beforeEach((to, _from, next) => {
   const userStore = useUserStore()
-  document.title = (to.meta.title as string) || 'Alsystem'
+  document.title = (to.meta.title as string) || 'ALSys'
   if (to.meta.requiresAuth !== false) {
     if (!userStore.token) {
       next({ path: '/login', query: { redirect: to.fullPath } })

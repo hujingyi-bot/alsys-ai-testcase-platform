@@ -11,7 +11,6 @@ public class AiGeneratedCaseVO {
   private String caseName;
   private String caseCode;
   private Integer caseLevel;
-  private Integer priority;
   private Integer caseStatus;
   /** Mind Elixir 脑图 JSON，保存用例时原样写入 */
   private String mindMapJson;

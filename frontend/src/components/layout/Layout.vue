@@ -1,7 +1,7 @@
 <template>
   <el-container class="layout">
     <el-aside :width="collapsed ? '64px' : '240px'" class="aside">
-      <div class="logo">{{ collapsed ? 'A' : 'Alsystem' }}</div>
+      <div class="logo">{{ collapsed ? 'A' : 'ALSys' }}</div>
       <el-menu
         :default-active="active"
         :collapse="collapsed"
@@ -73,7 +73,7 @@ const active = computed(() => {
   return p
 })
 
-const title = computed(() => (route.meta.title as string) || 'Alsystem')
+const title = computed(() => (route.meta.title as string) || 'ALSys')
 
 const mainAiChat = computed(() => route.meta.fullHeightChat === true)
 

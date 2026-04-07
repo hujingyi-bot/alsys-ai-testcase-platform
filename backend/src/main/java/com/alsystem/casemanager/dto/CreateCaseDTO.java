@@ -28,6 +28,4 @@ public class CreateCaseDTO {
   /** 用例等级 1-3，可选 */
   private Integer caseLevel;
 
-  /** 优先级 1-4，可选 */
-  private Integer priority;
 }

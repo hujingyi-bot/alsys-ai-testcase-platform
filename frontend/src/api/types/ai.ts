@@ -6,7 +6,6 @@ export interface AiGeneratedCase {
   caseName: string
   caseCode: string
   caseLevel: number
-  priority: number
   caseStatus: number
   mindMapJson?: string
 }

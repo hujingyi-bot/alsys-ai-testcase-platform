@@ -59,7 +59,6 @@ public class CaseServiceImpl implements CaseService {
       Long projectId,
       String caseName,
       Integer caseLevel,
-      Integer priority,
       Integer caseStatus,
       String folderPath) {
     // 先校验项目可访问性；不存在或无权限时直接抛错。
@@ -72,9 +71,6 @@ public class CaseServiceImpl implements CaseService {
     }
     if (caseLevel != null) {
       w.eq(TestCase::getCaseLevel, caseLevel);
-    }
-    if (priority != null) {
-      w.eq(TestCase::getPriority, priority);
     }
     if (caseStatus != null) {
       w.eq(TestCase::getCaseStatus, caseStatus);
@@ -133,9 +129,7 @@ public class CaseServiceImpl implements CaseService {
     c.setCaseName(dto.getCaseName());
     c.setCaseType(1);
     c.setCaseLevel(dto.getCaseLevel() != null ? dto.getCaseLevel() : 3);
-    c.setPriority(dto.getPriority() != null ? dto.getPriority() : 3);
     c.setCaseStatus(1);
-    c.setVersion("V1.0");
     c.setFolderPath(path);
     c.setFolderId(folderId);
     // 存储 mdContent；若为空则回退默认脑图 JSON。
@@ -231,7 +225,6 @@ public class CaseServiceImpl implements CaseService {
     vo.setCaseName(c.getCaseName());
     vo.setCaseCode(c.getCaseCode());
     vo.setCaseLevel(c.getCaseLevel());
-    vo.setPriority(c.getPriority());
     vo.setCaseStatus(c.getCaseStatus());
     if (c.getCreateTime() != null) {
       vo.setCreateTime(c.getCreateTime().format(DT));
@@ -250,7 +243,6 @@ public class CaseServiceImpl implements CaseService {
     vo.setCaseName(c.getCaseName());
     vo.setCaseCode(c.getCaseCode());
     vo.setCaseLevel(c.getCaseLevel());
-    vo.setPriority(c.getPriority());
     vo.setCaseStatus(c.getCaseStatus());
     vo.setFolderPath(c.getFolderPath());
     vo.setMindMapJson(c.getMindMapJson());

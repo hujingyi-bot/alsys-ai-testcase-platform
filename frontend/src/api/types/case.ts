@@ -4,7 +4,6 @@ export interface CaseListItem {
   caseName: string
   caseCode: string
   caseLevel: number
-  priority: number
   caseStatus: number
   createTime: string
   folderPath: string
@@ -16,7 +15,6 @@ export interface CaseListParams {
   projectId: string
   caseName?: string
   caseLevel?: number
-  priority?: number
   caseStatus?: number
   folderPath?: string
 }
@@ -27,7 +25,6 @@ export interface CaseDetail {
   caseName: string
   caseCode: string
   caseLevel: number
-  priority: number
   caseStatus: number
   folderPath: string
   mindMapJson: string

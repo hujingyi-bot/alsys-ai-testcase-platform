@@ -11,7 +11,6 @@ public class CaseListItemVO {
   private String caseName;
   private String caseCode;
   private Integer caseLevel;
-  private Integer priority;
   private Integer caseStatus;
   private String createTime;
   private String folderPath;

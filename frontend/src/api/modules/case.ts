@@ -42,7 +42,6 @@ export const createCase = (data: {
   /** 后端创建接口字段已调整为 mdContent（原 mindMapJson / xmindJson） */
   mdContent?: string
   caseLevel?: number
-  priority?: number
 }) => {
   return http.post<string>(Api.CreateCase, {
     projectId: data.projectId,
@@ -52,7 +51,6 @@ export const createCase = (data: {
     folderId: data.folderId ? data.folderId.replace(/^f-/, '') : undefined,
     mdContent: data.mdContent,
     caseLevel: data.caseLevel,
-    priority: data.priority,
   }) as unknown as Promise<string>
 }
 

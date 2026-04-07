@@ -1,7 +1,7 @@
 <template>
   <div class="login-wrap">
     <el-card class="card">
-      <h2>Alsystem 测试用例管理</h2>
+      <h2>ALSys 测试用例管理</h2>
       <el-form ref="formRef" :model="form" :rules="rules" label-position="top" @submit.prevent>
         <el-form-item label="用户名" prop="username">
           <el-input v-model="form.username" autocomplete="username" />

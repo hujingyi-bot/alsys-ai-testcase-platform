@@ -42,7 +42,6 @@ public class CaseController {
    * @param projectId 项目 ID（字符串形式，后续转 long）
    * @param caseName 用例名称（模糊查询，可空）
    * @param caseLevel 用例等级（可空）
-   * @param priority 优先级（可空）
    * @param caseStatus 用例状态（可空）
    * @param folderPath 目录路径（可空）
    * @return 统一响应包装后的分页结果
@@ -54,7 +53,6 @@ public class CaseController {
       @RequestParam String projectId,
       @RequestParam(required = false) String caseName,
       @RequestParam(required = false) Integer caseLevel,
-      @RequestParam(required = false) Integer priority,
       @RequestParam(required = false) Integer caseStatus,
       @RequestParam(required = false) String folderPath) {
     // 参数规范化：将前端字符串 projectId 转为 long。
@@ -62,7 +60,7 @@ public class CaseController {
     // 调用服务层执行过滤查询与分页聚合。
     return Result.ok(
         caseService.list(
-            pageNum, pageSize, pid, caseName, caseLevel, priority, caseStatus, folderPath));
+            pageNum, pageSize, pid, caseName, caseLevel, caseStatus, folderPath));
   }
 
   /**

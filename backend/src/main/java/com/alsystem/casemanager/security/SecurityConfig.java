@@ -61,19 +61,19 @@ public class SecurityConfig {
   public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
     // 关闭 CSRF，启用 CORS，使用 JWT 无状态会话。
     http.csrf()
-        .disable()
+        .disable()    // 关闭 CSRF
         .cors()
-        .and()
+        .and()  // 启用 CORS
         .sessionManagement()
-        .sessionCreationPolicy(SessionCreationPolicy.STATELESS)
+        .sessionCreationPolicy(SessionCreationPolicy.STATELESS)   // 设置无状态会话（不使用 session）
         .and()
         .exceptionHandling()
-        .authenticationEntryPoint(jwtAuthenticationEntryPoint)
+        .authenticationEntryPoint(jwtAuthenticationEntryPoint)    // 认证失败返回401
         .and()
         .authorizeRequests()
-        .antMatchers("/api/auth/login", "/api/auth/register")
+        .antMatchers("/api/auth/login", "/api/auth/register")   // 允许无认证通过：登录、注册
         .permitAll()
-        .antMatchers(HttpMethod.OPTIONS, "/**")
+        .antMatchers(HttpMethod.OPTIONS, "/**")   // 允许所有 OPTIONS 请求
         .permitAll()
         .anyRequest()
         .authenticated()

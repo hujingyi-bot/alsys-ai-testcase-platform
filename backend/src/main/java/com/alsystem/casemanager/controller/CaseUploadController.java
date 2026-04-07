@@ -159,13 +159,10 @@ public class CaseUploadController {
     c.setCaseName(caseName);
     // 调用：设置 case_type（当前系统默认 1：功能）
     c.setCaseType(1);
-    // 调用：默认等级/优先级
+    // 调用：默认等级
     c.setCaseLevel(3);
-    c.setPriority(3);
     // 调用：默认状态（1：草稿）
     c.setCaseStatus(1);
-    // 调用：默认版本
-    c.setVersion("V1.0");
     // 调用：写入目录路径与 folder_id（用于树形展示与筛选）
     c.setFolderPath(folderPath);
     c.setFolderId(fid);

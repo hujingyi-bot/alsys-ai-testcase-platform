@@ -821,7 +821,6 @@ async function confirmSave() {
       folderId: folderIdForSave.value || undefined,
       mdContent: row.mindMapJson,
       caseLevel: row.caseLevel,
-      priority: row.priority,
     })
     ElMessage.success('已保存到项目')
     saveVisible.value = false

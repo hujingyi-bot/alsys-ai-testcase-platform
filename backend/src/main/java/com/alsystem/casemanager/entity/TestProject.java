@@ -4,7 +4,6 @@ import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableLogic;
 import com.baomidou.mybatisplus.annotation.TableName;
-import java.time.LocalDate;
 import java.time.LocalDateTime;
 import lombok.Data;
 
@@ -23,10 +22,6 @@ public class TestProject {
   private String projectCode;
   /** 项目描述。 */
   private String projectDesc;
-  /** 开始日期。 */
-  private LocalDate startDate;
-  /** 结束日期。 */
-  private LocalDate endDate;
   /** 项目状态。 */
   private Integer status;
 

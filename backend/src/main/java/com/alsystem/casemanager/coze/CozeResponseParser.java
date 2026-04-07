@@ -244,7 +244,6 @@ public final class CozeResponseParser {
     }
     vo.setCaseCode(code);
     vo.setCaseLevel(intOr(n, "caseLevel", "case_level", 3));
-    vo.setPriority(intOr(n, "priority", null, 3));
     vo.setCaseStatus(intOr(n, "caseStatus", "case_status", 1));
     String mind = text(n, "mindMapJson", "mind_map_json");
     vo.setMindMapJson(mind);
